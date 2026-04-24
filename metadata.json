@@ -1,0 +1,6 @@
+{
+  "name": "Stock-Viewer",
+  "description": "2026년 4월 24일 기준 실시간 시장 데이터와 기업 재무 분석을 제공하는 종합 주식 현황판 대시보드입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
